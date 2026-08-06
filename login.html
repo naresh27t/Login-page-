@@ -1,0 +1,177 @@
+<Set-Location -LiteralPath 'Naresh T login  EXAM'; @'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page Assignment for NGP</title>
+  <style>
+    :root {
+      --bg: #f8f9ff;
+      --card: #ffffff;
+      --primary: #ff7c4d;
+      --text: #02040a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, rgba(255, 124, 77, 0.17), transparent 35%),
+                  var(--bg);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .login-card {
+      width: min(420px, 100%);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .login-header {
+      padding: 32px 32px 32px;
+      border-bottom: 1px solid rgba(142, 147, 154, 0.14);
+    }
+
+    .login-header h1 {
+      font-size: 2.19rem;
+      margin-bottom: 10px;
+    }
+
+    .login-header p {
+      line-height: 2.1;
+    }
+
+    .login-body {
+      padding: 32px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .field {
+      display: grid;
+      gap: 10px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff8fe;
+      color: var(--text);
+      font-size: 1rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: rgba(77, 107, 255, 0.45);
+      box-shadow: 0 0 0 4px rgba(77, 107, 255, 0.12);
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .actions .remember {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .actions a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .submit-button {
+      width: 100%;
+      padding: 15px 18px;
+      border: none;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #4d6bff, #2a56f0);
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .submit-button:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+    }
+
+    .alternative {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 8px;
+    }
+
+    .alternative button {
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    @media (max-width: 420px) {
+      .login-card {
+        border-radius: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="login System">
+    <header class="login-header">
+        <img src="logo.png" alt="Chitchat Logo" style="width: 20px; height: 20px;">
+      <h1>CHITCHAT</h1>
+      <p>Hello Everyone , We are Chitchat</p>
+    </header>
+
+    <form class="login-body" action="#" method="post">
+      <div class="field">
+        <img src="facebook.png" alt="Chitchat Logo" style="width: 20px; height: 20px;">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="Demo@123gmail.com" required>
+      </div>
+
+      <div class="field">
+        <img src="google.png" alt="Chitchat Logo" style="width: 20px; height: 20px;">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="password" required>
+        <img src="twitter.png" alt="Chitchat Logo" style="width: 20px; height: 20px;">
+      </div>
+
+      <div class="actions">
+        <label class="Remember Me">
+          <input type="checkbox" name="Remember Me"> Remember Me
+        </label>
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="Login" class="Login-button">Login</button>
+
+      <p class="alternative">New here? <button type="button" onclick="alert('Replace with signup flow')">Create an account</button></p>
+    </form>
+  </article>
+</body>
+</html>
